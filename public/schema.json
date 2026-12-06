@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ceramic-tiler.pages.dev/#website",
+      "url": "https://ceramic-tiler.pages.dev/",
+      "name": "مبلط سيراميك وبرسلان الجبيل ابو ركان",
+      "inLanguage": "ar-SA",
+      "description": "مبلط سيراميك وبرسلان الجبيل ابو ركان لتركيب البورسلان قص ليزر والسيراميك والرخام والأحواش وترميم البلاط في الجبيل الصناعية والبلد. تواصل: 0578327507."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ceramic-tiler.pages.dev/#webpage",
+      "url": "https://ceramic-tiler.pages.dev/",
+      "name": "مبلط سيراميك وبرسلان الجبيل ابو ركان | معلم بلاط وسيراميك بالجبيل",
+      "isPartOf": {
+        "@id": "https://ceramic-tiler.pages.dev/#website"
+      },
+      "inLanguage": "ar-SA",
+      "description": "مبلط سيراميك وبرسلان الجبيل ابو ركان لتركيب البورسلان قص ليزر والسيراميك والرخام والأحواش وترميم البلاط في الجبيل الصناعية والبلد. تواصل: 0578327507."
+    }
+  ]
+}

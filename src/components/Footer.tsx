@@ -38,6 +38,9 @@ export function Footer() {
             <a href="#faq" className="hover:text-[#C9A66B] transition-colors">
               الأسئلة الشائعة
             </a>
+            <a href="/sitemap.xml" className="hover:text-[#C9A66B] transition-colors">
+              خريطة الموقع
+            </a>
             <a
               href={`tel:${CONTACT_PHONE_DISPLAY}`}
               dir="ltr"
